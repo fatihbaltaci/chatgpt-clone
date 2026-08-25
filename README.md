@@ -1,3 +1,5 @@
+
+
 # 🤖 Self Hosted ChatGPT Clone
 
 ChatGPT Clone: Self Hosted, Full-Stack Conversational AI Platform powered by React, Django REST Framework, and PostgreSQL and OpenAI's GPT-3.5 API. Most of the code is written by [GPT-4 model](https://openai.com/product/gpt-4). 
@@ -56,7 +58,7 @@ cd chatgpt-clone
 
 Update the `OPENAI_API_KEY` key in the [.envs/.env](.envs/.env) file with your OpenAI API Key. You can also update the other environment variables in this file.
 
-### 🚀 Run the Project
+### 🚀 Run the Project
 
 ```bash
 docker-compose build
@@ -126,7 +128,7 @@ cd chatgpt_backend
 ./migrate_run_server.sh
 ```
 
-To access Django Admin, go to http://localhost:8090/admin/ and login with the superuser credentials you set in the [.env.dev](.envs/.env.dev) file
+To access Django Admin, go to http://localhost:8090/api/admin/ and login with the superuser credentials you set in the [.env.dev](.envs/.env.dev) file
 
 ### 🐘 Access the Database Shell
 
@@ -137,7 +139,7 @@ cd chatgpt_backend
 ./db_shell.sh
 ```
 
-## Frontend
+## Frontend
 
 ### Installation
 
